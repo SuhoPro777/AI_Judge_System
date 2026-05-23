@@ -1,0 +1,98 @@
+# ─── Web Framework ──────────────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+pydantic==2.7.0
+httpx==0.27.0
+
+# ─── AI / LLM ───────────────────────────────────────────────────────────────
+openai==1.30.0
+anthropic==0.28.0
+tiktoken==0.7.0
+transformers==4.41.0
+torch==2.3.0
+
+# ─── Embedding & Vector DB ──────────────────────────────────────────────────
+sentence-transformers==3.0.0
+qdrant-client==1.9.0
+faiss-cpu==1.8.0
+
+# ─── Database ───────────────────────────────────────────────────────────────
+sqlalchemy[asyncio]==2.0.30
+asyncpg==0.29.0
+alembic==1.13.1
+redis==5.0.4
+aioredis==2.0.1
+
+# ─── Vision / Image ──────────────────────────────────────────────────────────
+opencv-python==4.9.0.80
+Pillow==10.3.0
+ultralytics==8.2.0         # YOLOv8
+face-recognition==1.3.0
+deepface==0.0.93
+insightface==0.7.3
+
+# ─── Audio / Speech ──────────────────────────────────────────────────────────
+openai-whisper==20231117
+pyaudio==0.2.14
+pydub==0.25.1
+librosa==0.10.2
+noisereduce==3.0.2
+pyannote.audio==3.1.1      # Speaker diarization
+
+# ─── NLP ─────────────────────────────────────────────────────────────────────
+spacy==3.7.4
+nltk==3.8.1
+langdetect==1.0.9
+googletrans==4.0.0rc1
+deep-translator==1.11.4
+
+# ─── Web Scraping ─────────────────────────────────────────────────────────────
+aiohttp==3.9.5
+beautifulsoup4==4.12.3
+playwright==1.44.0
+
+# ─── Cybersecurity ────────────────────────────────────────────────────────────
+scapy==2.5.0
+dpkt==1.9.8
+python-whois==0.9.4
+
+# ─── Social Media ─────────────────────────────────────────────────────────────
+telethon==1.35.0           # Telegram
+tweepy==4.14.0             # Twitter/X
+facebook-sdk==3.1.0
+praw==7.7.1                # Reddit
+
+# ─── VoIP ─────────────────────────────────────────────────────────────────────
+panoramisk==0.0.5          # Asterisk AMI
+ESL==1.4.18                # FreeSWITCH ESL
+
+# ─── Cryptography & Security ──────────────────────────────────────────────────
+cryptography==42.0.7
+PyJWT==2.8.0
+passlib[bcrypt]==1.7.4
+python-jose==3.3.0
+
+# ─── Data Processing ──────────────────────────────────────────────────────────
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.0
+scikit-learn==1.4.2
+
+# ─── Async & Utilities ────────────────────────────────────────────────────────
+aiofiles==23.2.1
+python-dotenv==1.0.1
+loguru==0.7.2
+rich==13.7.1               # Beautiful terminal output
+tqdm==4.66.4
+schedule==1.2.2
+
+# ─── Testing ──────────────────────────────────────────────────────────────────
+pytest==8.2.0
+pytest-asyncio==0.23.7
+pytest-cov==5.0.0
+httpx==0.27.0              # Test client
+
+# ─── Documentation ───────────────────────────────────────────────────────────
+mkdocs==1.6.0
+mkdocs-material==9.5.25
